@@ -1,0 +1,74 @@
+To run your Python project on another PC from scratch, follow these steps:  
+
+---
+
+### **1. Copy Your Project Folder to the Target PC**  
+Ensure the folder contains:  
+✅ Your Python script (e.g., `app.py`)  
+✅ `requirements.txt` (contains dependencies)  
+✅ `shape_predictor_68_face_landmarks.dat`  
+
+Transfer this folder via USB, cloud storage, or file sharing.  
+
+---
+
+### **2. Install Python (If Not Installed)**  
+- Download Python 3.8.10 from [python.org](https://www.python.org/downloads/release/python-3810/).  
+- Install it and **select "Add Python to PATH"** during installation.  
+
+Verify installation:  
+```sh
+python --version
+```
+
+---
+
+### **3. Open Terminal or Command Prompt**  
+Navigate to your project folder:  
+```sh
+cd path\to\your\project
+```
+
+---
+
+### **4. Create and Activate a Virtual Environment**  
+Create a virtual environment:  
+```sh
+python -m venv myenv
+```
+
+Activate it:  
+```sh
+myenv\Scripts\activate  # Windows
+source myenv/bin/activate  # Linux/Mac
+```
+
+---
+
+### **5. Install Dependencies**  
+```sh
+pip install -r requirements.txt
+```
+
+---
+
+### **6. Place the `.dat` File in the Correct Location**  
+Ensure `shape_predictor_68_face_landmarks.dat` is at the expected path, e.g., inside your project folder.  
+
+---
+
+### **7. Run the Python Script**  
+```sh
+python app.py
+```
+If it’s a Flask app, it should start the server. If it’s a normal script, it should run as expected.  
+
+---
+
+### **8. (Optional) Test the Flask App**  
+If your script is a Flask application, open a browser and go to:  
+```sh
+http://127.0.0.1:5000/
+```
+
+🚀 Now your project should work on the new PC!

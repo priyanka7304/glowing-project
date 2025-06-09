@@ -1,0 +1,257 @@
+[
+    {
+        "pincode": 110001,
+        "state": "Delhi",
+        "district": "Connaught Place"
+    },
+    {
+        "pincode": 110002,
+        "state": "Delhi",
+        "district": "Daryaganj"
+    },
+    {
+        "pincode": 110003,
+        "state": "Delhi",
+        "district": "Lodhi Road"
+    },
+    {
+        "pincode": 110004,
+        "state": "Delhi",
+        "district": "Chanakyapuri"
+    },
+    {
+        "pincode": 110005,
+        "state": "Delhi",
+        "district": "Karol Bagh"
+    },
+    {
+        "pincode": 400001,
+        "state": "Maharashtra",
+        "district": "Mumbai Fort"
+    },
+    {
+        "pincode": 400002,
+        "state": "Maharashtra",
+        "district": "Kalbadevi"
+    },
+    {
+        "pincode": 400003,
+        "state": "Maharashtra",
+        "district": "Mandvi"
+    },
+    {
+        "pincode": 400004,
+        "state": "Maharashtra",
+        "district": "Girgaon"
+    },
+    {
+        "pincode": 400005,
+        "state": "Maharashtra",
+        "district": "Colaba"
+    },
+    {
+        "pincode": 560001,
+        "state": "Karnataka",
+        "district": "Bangalore GPO"
+    },
+    {
+        "pincode": 560002,
+        "state": "Karnataka",
+        "district": "Chickpet"
+    },
+    {
+        "pincode": 560003,
+        "state": "Karnataka",
+        "district": "Malleswaram"
+    },
+    {
+        "pincode": 560004,
+        "state": "Karnataka",
+        "district": "Basavanagudi"
+    },
+    {
+        "pincode": 560005,
+        "state": "Karnataka",
+        "district": "Frazer Town"
+    },
+    {
+        "pincode": 600001,
+        "state": "Tamil Nadu",
+        "district": "Chennai GPO"
+    },
+    {
+        "pincode": 600002,
+        "state": "Tamil Nadu",
+        "district": "Anna Salai"
+    },
+    {
+        "pincode": 600003,
+        "state": "Tamil Nadu",
+        "district": "Parrys"
+    },
+    {
+        "pincode": 600004,
+        "state": "Tamil Nadu",
+        "district": "Mylapore"
+    },
+    {
+        "pincode": 600005,
+        "state": "Tamil Nadu",
+        "district": "Teynampet"
+    },
+    {
+        "pincode": 700001,
+        "state": "West Bengal",
+        "district": "Kolkata GPO"
+    },
+    {
+        "pincode": 700002,
+        "state": "West Bengal",
+        "district": "Barabazar Market"
+    },
+    {
+        "pincode": 700003,
+        "state": "West Bengal",
+        "district": "Jorasanko"
+    },
+    {
+        "pincode": 700004,
+        "state": "West Bengal",
+        "district": "Shyambazar"
+    },
+    {
+        "pincode": 700005,
+        "state": "West Bengal",
+        "district": "Bagbazar"
+    },
+    {
+        "pincode": 395001,
+        "state": "Gujarat",
+        "district": "Surat GPO"
+    },
+    {
+        "pincode": 395002,
+        "state": "Gujarat",
+        "district": "Nanpura"
+    },
+    {
+        "pincode": 395003,
+        "state": "Gujarat",
+        "district": "Udhna"
+    },
+    {
+        "pincode": 395004,
+        "state": "Gujarat",
+        "district": "Katargam"
+    },
+    {
+        "pincode": 395005,
+        "state": "Gujarat",
+        "district": "Varachha"
+    },
+    {
+        "pincode": 395009,
+        "state": "Gujarat",
+        "district": "Pal"
+    },
+    {
+        "pincode": 302001,
+        "state": "Rajasthan",
+        "district": "Jaipur GPO"
+    },
+    {
+        "pincode": 302002,
+        "state": "Rajasthan",
+        "district": "Adarsh Nagar"
+    },
+    {
+        "pincode": 302003,
+        "state": "Rajasthan",
+        "district": "Shastri Nagar"
+    },
+    {
+        "pincode": 302004,
+        "state": "Rajasthan",
+        "district": "Mansarovar"
+    },
+    {
+        "pincode": 302005,
+        "state": "Rajasthan",
+        "district": "Vaishali Nagar"
+    },
+    {
+        "pincode": 226001,
+        "state": "Uttar Pradesh",
+        "district": "Lucknow GPO"
+    },
+    {
+        "pincode": 226002,
+        "state": "Uttar Pradesh",
+        "district": "Aminabad"
+    },
+    {
+        "pincode": 226003,
+        "state": "Uttar Pradesh",
+        "district": "Hazratganj"
+    },
+    {
+        "pincode": 226004,
+        "state": "Uttar Pradesh",
+        "district": "Aliganj"
+    },
+    {
+        "pincode": 226005,
+        "state": "Uttar Pradesh",
+        "district": "Gomti Nagar"
+    },
+    {
+        "pincode": 462001,
+        "state": "Madhya Pradesh",
+        "district": "Bhopal GPO"
+    },
+    {
+        "pincode": 462002,
+        "state": "Madhya Pradesh",
+        "district": "MP Nagar"
+    },
+    {
+        "pincode": 462003,
+        "state": "Madhya Pradesh",
+        "district": "TT Nagar"
+    },
+    {
+        "pincode": 462004,
+        "state": "Madhya Pradesh",
+        "district": "Shahpura"
+    },
+    {
+        "pincode": 462005,
+        "state": "Madhya Pradesh",
+        "district": "Kolar Road"
+    },
+    {
+        "pincode": 682001,
+        "state": "Kerala",
+        "district": "Ernakulam"
+    },
+    {
+        "pincode": 682002,
+        "state": "Kerala",
+        "district": "Kaloor"
+    },
+    {
+        "pincode": 682003,
+        "state": "Kerala",
+        "district": "Fort Kochi"
+    },
+    {
+        "pincode": 682004,
+        "state": "Kerala",
+        "district": "Vyttila"
+    },
+    {
+        "pincode": 682005,
+        "state": "Kerala",
+        "district": "Edapally"
+    }
+]
